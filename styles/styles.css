@@ -1,86 +1,17 @@
-* {
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
-body {
-    max-width: 840px;
-    margin: 0 auto;
-    padding: 1rem;
-    font-family: Arial, sans-serif;
-    line-height: 1.6;
-}
-
-header,
-footer {
-    margin-bottom: 1rem;
-    padding: 1rem;
-    background-color: #243b53;
-    color: white;
-    text-align: center;
-}
-
-nav a {
-    margin: 0 1rem;
-    color: white;
-}
-
+/* Heading styling */
 h1 {
-    margin-bottom: 1rem;
-    color: #243b53;
-}
-
-p {
-    margin-bottom: 1rem;
-}
-
-.profile-image {
-    float: right;
-    width: 200px;
-    height: auto;
-    margin: 0 0 1rem 1rem;
-}
-
-aside {
-    position: relative;
-    width: 20em;
-    margin: 2rem auto;
+    color: navy;
     text-align: center;
 }
 
-aside img {
-    width: 100%;
-    height: auto;
-}
-
-aside h2 {
-    position: absolute;
-    top: 1rem;
-    left: 0;
-    width: 100%;
-    padding: 0.5rem;
-    background-color: rgb(255 255 255 / 80%);
-}
-
-ul {
-    margin-bottom: 1rem;
-}
-
-.box {
-    margin: 1rem;
-    border: 1px solid rgb(0 0 0 / 10%);
-    padding: 1rem;
-    background-color: #e8eef2;
-    color: #000;
-}
-
-main::after {
-    display: block;
-    clear: both;
-    content: "";
-}
-
+/* Navigation styling */
 nav {
     background-color: navy;
     padding: 10px;
@@ -88,7 +19,6 @@ nav {
 
 nav a {
     color: white;
-    display: block;
     padding: 10px;
     text-decoration: none;
 }
