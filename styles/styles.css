@@ -1,18 +1,62 @@
+/* Navigation */
+nav {
+    background-color: navy;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    display: inline-block;
+    padding: 10px;
+    text-decoration: none;
+}
+
+/* Main content */
 main {
     max-width: 840px;
     margin: 0 auto;
 }
 
+/* Main heading */
+h1 {
+    color: navy;
+    text-align: center;
+}
+
+/* Main image */
+main img {
+    width: 150px;
+    height: auto;
+    border: 2px solid navy;
+}
+
+/* Aside section */
 aside {
     width: 300px;
     margin: 20px auto;
-    border: 2px solid #333;
+    border: 1px solid navy;
     padding: 15px;
     background-color: #eeeeee;
-    color: #222222;
+    color: #333333;
 }
 
+/* Aside image */
 aside img {
     width: 200px;
     height: auto;
+}
+
+/* Paragraph */
+p {
+    padding: 5px;
+    line-height: 1.5;
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: navy;
+    color: white;
+    text-align: center;
 }
