@@ -14,7 +14,6 @@ nav a {
 /* Main content */
 main {
     max-width: 840px;
-    margin: 0 auto;
 }
 
 /* Main heading */
@@ -32,9 +31,9 @@ main img {
 
 /* Aside section */
 aside {
-    width: 300px;
-    margin: 20px auto;
-    border: 1px solid navy;
+    width: 20em;
+    margin: 1rem;
+    border: 1px solid rgba(0, 0, 128, 0.261);
     padding: 15px;
     background-color: #eeeeee;
     color: #333333;
