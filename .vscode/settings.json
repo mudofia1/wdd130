@@ -60,12 +60,5 @@
   "chat.includeReferencedInstructions": true,
   "chat.useAgentsMdFile": true,
   // limit Intellisense help in the terminal
-  "terminal.integrated.initialHint": false,
-  "python-envs.pythonProjects": [
-    {
-      "path": "images",
-      "envManager": "ms-python.python:venv",
-      "packageManager": "ms-python.python:pip"
-    }
-  ]
+  "terminal.integrated.initialHint": false
 }
