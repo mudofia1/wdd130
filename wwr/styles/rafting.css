@@ -322,3 +322,74 @@ footer {
         height: 160px;
     }
 }
+
+/* HOME PAGE INTRODUCTION */
+.home-intro {
+    padding: 50px 5%;
+    text-align: center;
+    background-color: var(--section-background);
+}
+
+.home-intro h2 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+.home-intro p {
+    max-width: 800px;
+    margin: 0 auto 25px;
+    line-height: 1.8;
+}
+
+/* HOME PAGE CONTACT SECTION */
+.home-contact {
+    padding: 50px 5%;
+    text-align: center;
+    background-color: white;
+}
+
+.home-contact h2 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+.home-contact p {
+    max-width: 800px;
+    margin: 0 auto 25px;
+    line-height: 1.8;
+}
+
+/* HOME PAGE BUTTONS */
+.home-intro a,
+.home-contact a {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.home-intro a:hover,
+.home-contact a:hover {
+    background-color: #0b6688;
+    color: var(--secondary-color);
+}
+
+/* HOME PAGE RESPONSIVE DESIGN */
+@media screen and (max-width: 600px) {
+
+    .home-intro,
+    .home-contact {
+        padding: 35px 5%;
+    }
+
+    .home-intro h2,
+    .home-contact h2 {
+        font-size: 1.5rem;
+    }
+}
