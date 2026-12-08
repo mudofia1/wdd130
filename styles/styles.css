@@ -1,26 +1,38 @@
+```css
+
 /* Navigation */
 nav {
     background-color: navy;
     padding: 10px;
+    text-align: center;
 }
 
 nav a {
     color: white;
-    display: block;
+    display: inline-block;
     padding: 10px;
     text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #333366;
+    text-decoration: underline;
 }
 
 /* Main content */
 main {
     max-width: 840px;
     margin: 20px auto;
+    padding: 15px;
 }
 
 /* Main heading */
 h1 {
     color: navy;
     text-align: center;
+    border-bottom: 2px solid navy;
+    padding-bottom: 10px;
 }
 
 /* Main image */
@@ -28,17 +40,31 @@ main img {
     width: 150px;
     height: auto;
     border: 2px solid navy;
+    padding: 3px;
+    float: right;
+    margin: 0 0 15px 15px;
+}
+
+/* Paragraph */
+p {
+    line-height: 1.5;
+    padding: 0;
 }
 
 /* Aside section */
 aside {
     width: 20em;
-    margin: 1rem;
-    border: 1px solid rgba(0, 0, 128, 0.261);
+    margin: 20px auto;
+    border: 1px solid rgba(0, 0, 128, 0.3);
     padding: 15px;
     background-color: #eeeeee;
     color: #333333;
     text-align: center;
+}
+
+/* Aside heading */
+aside h2 {
+    color: navy;
 }
 
 /* Aside image */
@@ -47,17 +73,36 @@ aside img {
     height: auto;
 }
 
-/* Paragraph */
-p {
-    padding: 0;
-    line-height: 1.5;
-}
-
+/* Footer */
 footer {
-    margin-top: 15px;
+    margin-top: 20px;
     border-top: 1px solid #000;
     padding: 15px;
     background-color: navy;
     color: white;
     text-align: center;
 }
+
+/* Small screens */
+@media screen and (max-width: 600px) {
+    main {
+        padding: 10px;
+    }
+
+    main img {
+        float: none;
+        display: block;
+        margin: 15px auto;
+    }
+
+    aside {
+        width: auto;
+        margin: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+    }
+}
+
+```
