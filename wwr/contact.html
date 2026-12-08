@@ -64,6 +64,10 @@
             </figure>
         </section>
 
+        <section class="contact-photo">
+            <h2>Experience the River</h2>
+            <img src="images/rafting10_1024.jpg" alt="Whitewater rafting adventure on the river">
+        </section>
         <section class="contact-form-section">
             <h2>Send Us a Message</h2>
 
@@ -78,26 +82,25 @@
                     <legend>What is your message about?</legend>
 
                     <label>
-                        <input type="radio" name="purpose" value="general" required>
+                        <input type="radio" id="general" name="purpose" value="general" required>
                         General Inquiry
                     </label>
 
                     <label>
-                        <input type="radio" name="purpose" value="reservation">
+                        <input type="radio" id="reservation" name="purpose" value="reservation">
                         Reservation Question
                     </label>
 
                     <label>
-                        <input type="radio" name="purpose" value="suggestion">
+                        <input type="radio" id="suggestion" name="purpose" value="suggestion">
                         Website Suggestion
                     </label>
                 </fieldset>
-
                 <label for="message">Your message</label>
                 <textarea id="message" name="message" rows="6" required></textarea>
 
                 <label>
-                    <input type="checkbox" name="newsletter">
+                    <input type="checkbox" id="newsletter" name="newsletter">
                     Please subscribe me to the monthly newsletter
                 </label>
 
@@ -107,9 +110,26 @@
     </main>
 
     <footer>
-        <p>&copy; 2026 Whitewater Rafting | Margaret Udofia</p>
-    </footer>
 
+        <p>&copy; 2026 Whitewater Rafting | Margaret Udofia</p>
+
+        <nav class="socialmedia">
+
+            <a href="https://facebook.com">
+                <img src="images/facebook.svg" alt="Facebook">
+            </a>
+
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.svg" alt="LinkedIn">
+            </a>
+
+            <a href="https://instagram.com">
+                <img src="images/instagram.svg" alt="Instagram">
+            </a>
+
+        </nav>
+
+    </footer>
 </body>
 
 </html>
